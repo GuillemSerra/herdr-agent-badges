@@ -1,0 +1,6 @@
+{
+  "place": "none",
+  "title": "Agent badges",
+  "overlay": { "kind": "dialog", "width": 560 },
+  "palette": [{ "title": "Agent badges", "command": "mod.open", "args": { "name": "agent-badges" }, "words": "badges state label legend" }]
+}

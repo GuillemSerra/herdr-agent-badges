@@ -1,0 +1,54 @@
+name: Bug report
+description: The legend or a badge is wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not paste a private label value. For a vulnerability, read SECURITY.md and use **Report a vulnerability** in the Security tab.
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "15.2"
+    validations:
+      required: true
+  - type: input
+    id: herdr
+    attributes:
+      label: Herdr version
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: Host mod and its version
+      description: The mod that shows the wrong badge, for example herdr-agent-focus or herdr-switcher. Write "legend" when the Agent badges dialog is wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: settings
+    attributes:
+      label: Your settings.json
+      description: Paste the file, with no private values.
+      render: json
+    validations:
+      required: true
+  - type: input
+    id: label
+    attributes:
+      label: Label value on the terminal
+      description: The output of `hc ls --json` for the label key, or the value that you set with `hc label`.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you saw
+      description: For example, "The badge shows the word and no icon".
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
