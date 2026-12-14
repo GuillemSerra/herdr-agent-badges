@@ -51,3 +51,4 @@ HERDR_APP_HOME=$(mktemp -d) ./install.sh
 | `RECIPE.md` | The brief to build this mod again from an empty folder. |
 | `scripts/demo/` | The script that draws every image, and its fictional data. |
 | `docs/` | The brand kit, the media and the demo fonts. |
+| `LICENSE` | The MIT license. |

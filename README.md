@@ -180,3 +180,7 @@ Each host reads `settings.json` with `readTextFile` and watches the folder with 
 To run the tests, read [CONTRIBUTING.md](CONTRIBUTING.md).
 
 <sub>The images come from a real Herdr window with fictional data. Run `uv run --no-project --with fonttools python3 scripts/demo/render.py --focus ../herdr-agent-focus`, then `uv run --no-project --with fonttools python3 scripts/demo/brand.py`. [CONTRIBUTING.md](CONTRIBUTING.md) lists what they need.</sub>
+
+## License
+
+MIT. See [LICENSE](LICENSE). The icons in `icons/` keep the Lucide ISC license, and the demo fonts in `docs/demo/fonts/` keep their own licenses.
